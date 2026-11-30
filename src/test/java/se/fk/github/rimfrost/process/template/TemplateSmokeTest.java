@@ -67,6 +67,8 @@ class TemplateSmokeTest
    private static final String processId = "template";
    //TODO Change to an aktivitets-ID from the process's BPMN file
    private static final String aktivitetId = "a0403d8d-ce42-46b2-967d-e0d2d0fe3a5b";
+   //TODO Change to match handlaggning.instance.base-url in application.properties
+   private static final String handlaggningInstanceBaseUrl = "http://handlaggning-instance-url:8080";
 
    @ConfigProperty(name = "kafka.bootstrap.servers")
    String bootstrapServers;
@@ -88,6 +90,7 @@ class TemplateSmokeTest
       var kompletteringRequestMessagePayload = mapper.readValue(kompletteringRequest, RegelRequestMessagePayload.class);
       assertEquals(handlaggningId, kompletteringRequestMessagePayload.getData().getHandlaggningId());
       assertEquals(processvyUrl, kompletteringRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, kompletteringRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       // Wait for kafka responder to complete
       responderKomplettering.get(topicTimeout, TimeUnit.SECONDS);
@@ -97,6 +100,7 @@ class TemplateSmokeTest
       var regelRequestMessagePayload = mapper.readValue(regelRequest, RegelRequestMessagePayload.class);
       assertEquals(handlaggningId, regelRequestMessagePayload.getData().getHandlaggningId());
       assertEquals(processvyUrl, regelRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, regelRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       // Wait for kafka responder to complete
       responderRegel.get(topicTimeout, TimeUnit.SECONDS);
