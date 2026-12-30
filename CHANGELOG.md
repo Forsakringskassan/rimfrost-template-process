@@ -2,6 +2,24 @@
 
 Changelog of rimfrost-template-process.
 
+## 1.4.0 (2026-12-20)
+
+### Features
+
+-  Add support for setting handlaggningInstanceBaseUrl ([1d5dd](https://github.com/Forsakringskassan/rimfrost-template-process/commit/1d5dd8e2872630c) Lars Persson)  
+
+### Bug Fixes
+
+-  Bump dependencies ([11dd4](https://github.com/Forsakringskassan/rimfrost-template-process/commit/11dd4cadbe97d6b) Lars Persson)  
+-  **deps**  update dependency se.fk.rimfrost.framework.regel:rimfrost-framework-regel-asyncapi to v1.3.1 ([d824f](https://github.com/Forsakringskassan/rimfrost-template-process/commit/d824f0bd885b04c) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.apache.maven.plugins:maven-failsafe-plugin to v3.7.0 ([b09aa](https://github.com/Forsakringskassan/rimfrost-template-process/commit/b09aa635c2200b5) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([ea3c9](https://github.com/Forsakringskassan/rimfrost-template-process/commit/ea3c973e1df8c62) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([faadf](https://github.com/Forsakringskassan/rimfrost-template-process/commit/faadfa44ed4e6d2) renovate[bot])  
+## rimfrost-1_3 (2026-11-20)
+
 ## 1.3.0 (2026-11-20)
 
 ### Features
